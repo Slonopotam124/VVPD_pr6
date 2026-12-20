@@ -70,6 +70,9 @@ def main() -> None:
         elif choice == "3":
             sys.exit(0)
 
+        else:
+            print("Ошибка: неверный пункт меню. Попробуйте снова.")
+
 
 if __name__ == "__main__":
     main()
