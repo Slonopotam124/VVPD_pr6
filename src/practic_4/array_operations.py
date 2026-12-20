@@ -62,3 +62,11 @@ def sum_positives_in_nonzero_rows(arr: np.ndarray) -> None:
         f"которые стоят в строках,"
         f"не содержащих нулевых элементов: {result}"
     )
+
+
+def print_statistics(arr: np.ndarray) -> None:
+    """Выводит минимальное, максимальное и среднее значения
+    элементов массива."""
+    print(f"Минимальный элемент: {np.min(arr)}")
+    print(f"Максимальный элемент: {np.max(arr)}")
+    print(f"Среднее значение: {np.mean(arr):.4f}")
