@@ -1,3 +1,3 @@
-from practic_4 import input
+from practic_4 import array_input
 
-__all__ = ["input"]
+__all__ = ["array_input"]

@@ -1,9 +1,11 @@
 import sys
-
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import numpy as np
 
 from practic_4 import array_operations as ops
-from practic_4.input import create_array
+
+from practic_4.array_input import create_array
 
 
 def operations_menu(arr: np.ndarray) -> None:

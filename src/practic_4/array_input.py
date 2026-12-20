@@ -2,7 +2,7 @@ import numpy as np
 
 
 def get_array_size() -> tuple[int, int]:
-    """Получение корректных размеров числа от пользователя"""
+    """Получение корректных размеров массива от пользователя"""
     while True:
         try:
             rows = int(input("Введите высоту массива (количество строк): "))
@@ -20,7 +20,8 @@ def fill_array(size: tuple[int, int]) -> np.ndarray | None:
     while True:
         rows, cols = size
         choice = input(
-            "Способ заполнения массива [1] Вручную | [2] Случайно (от 0 до 100) | [3] Назад: "
+            "Способ заполнения массива [1] Вручную | "
+            "[2] Случайно (от 0 до 100) | [3] Назад: "
         )
         if choice == "1":
             print("\nВвод элементов массива:")
@@ -30,8 +31,8 @@ def fill_array(size: tuple[int, int]) -> np.ndarray | None:
                 for j in range(cols):
                     while True:
                         try:
-                            val = float(input(f"Элемент [{i}][{j}]: "))
-                            row.append(val)
+                            value = float(input(f"Элемент [{i}][{j}]: "))
+                            row.append(value)
                             break
                         except ValueError:
                             print("Ошибка: введите число.")
@@ -46,6 +47,7 @@ def fill_array(size: tuple[int, int]) -> np.ndarray | None:
 
 
 def create_array() -> np.ndarray:
+    """Создаёт массив numpy, запрашивая размер и заполнение у пользователя."""
     while True:
         size = get_array_size()
         array = fill_array(size)
